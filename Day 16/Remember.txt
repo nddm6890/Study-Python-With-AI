@@ -1,0 +1,20 @@
+Day 16 > Remember.txt
+Bài 26 SGK: Hàm trong Python (Functions) - Đóng gói khối lệnh
+
+1. Khái niệm về Hàm:
+    - Hàm là một khối lệnh được đặt tên, gom nhóm các câu lệnh thực hiện một công việc cụ thể.
+    - Giúp code gọn gàng, dễ quản lý, tránh việc phải viết lặp đi lặp lại một đoạn code nhiều lần (Tái sử dụng code).
+
+2. Cú pháp khai báo và cấu trúc:
+    - Sử dụng từ khóa 'def' để định nghĩa hàm.
+    - Tên hàm tuân theo quy tắc đặt tên biến (không bắt đầu bằng số, không chứa kí tự đặc biệt ngoại trừ _).
+    - Các câu lệnh bên trong thân hàm bắt buộc phải viết thụt lề (indentation) đều nhau.
+
+    Cú pháp:
+    def ten_ham():
+        # Khối lệnh xử lý
+
+3. Cách vận hành và Gọi hàm:
+    - Khai báo hàm bằng 'def' chỉ là bước "định nghĩa" (lên khung sườn), khối lệnh bên trong chưa được chạy ngay.
+    - Để thực thi hàm, bắt buộc phải có câu lệnh "gọi hàm" bằng cách gõ: ten_ham().
+    - Có thể gọi một hàm chạy lại nhiều lần ở nhiều vị trí khác nhau trong chương trình.

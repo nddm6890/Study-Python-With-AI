@@ -1,0 +1,20 @@
+Day 4 > Remember.txt
+while và for
+
+Cấu trúc đơn giản của while:
+    while điều_kiện_1:
+        Code 1...
+        Update điều_kiện_1
+    Code 2
+
+Giải thích nguyên lý: Khi while chạy, nếu điều_kiện_1 là True thì nó sẽ chạy Code 1, khi nó FALSE thì nhảy ra chạy Code 2. Nếu không có dòng update điều_kiện_1 thì vòng lặp sẽ chạy vĩnh viễn (treo máy).
+
+Cấu trúc đơn giản của for:
+    for biến in range(số_vòng_lặp):
+        code...
+    
+    # Hoặc đầy đủ tham số:
+    for biến in range(bắt_đầu, điểm_cuối, bước_nhảy):
+        code...
+
+Giải thích nguyên lý: Vòng lặp for sẽ chạy với số lần định sẵn theo hàm range(). Sau mỗi vòng chạy, "biến" sẽ tự động nhận giá trị tiếp theo trong khoảng range mà không cần lệnh update thủ công.

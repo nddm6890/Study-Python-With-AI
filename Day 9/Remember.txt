@@ -1,0 +1,14 @@
+Day 9 > Remember.txt
+Tham số mặc định (Default Parameters) & Keyword Arguments
+
+1. Tham số mặc định là gì?
+    - Là kỹ thuật gán sẵn giá trị cho tham số ngay khi định nghĩa hàm (Ví dụ: def ham(a, b=10):).
+    - Giúp hàm linh hoạt: Người dùng không truyền thì hàm dùng giá trị mặc định, nếu người dùng truyền vào thì giá trị mới sẽ GHI ĐÈ lên giá trị cũ.
+
+2. Nguyên tắc vàng:
+    - Trong một hàm, các tham số mặc định BẮT BUỘC phải nằm ở cuối cùng (đứng sau tất cả các tham số thông thường).
+    - Viết sai thứ tự (Ví dụ: def ham(a=10, b):) sẽ dính lỗi cú pháp 'SyntaxError'.
+
+3. Keyword Arguments (Truyền tham số theo tên):
+    - Khi gọi hàm, ta có thể chỉ định chính xác tên tham số muốn truyền (Ví dụ: ham(ten, ly_do="Spam")).
+    - Giúp ta nhảy cóc qua các tham số mặc định khác ở giữa mà không làm lệch thứ tự nhận diện của hàm.

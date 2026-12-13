@@ -1,0 +1,4 @@
+[BÍ KÍP XỬ LÝ XÂU - BÀI 25 SGK]
+- .find("sub"): Tìm vị trí xâu con. Thấy thì trả về Index, không thấy trả về -1.
+- .split("char"): Bổ nhỏ xâu thành một LIST dựa trên kí tự phân tách.
+- "char".join(list): Gom các phần tử trong LIST nối lại thành một xâu duy nhất.

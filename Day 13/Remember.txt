@@ -1,0 +1,19 @@
+Day 13 > Remember.txt
+Xử lý Thời gian với Module datetime (Hạn dùng & Đếm ngược)
+
+1. Phân biệt cách Import để tránh lỗi AttributeError:
+    - Cách 1: "import datetime" -> Khi dùng phải gọi đầy đủ: datetime.datetime.now() hoặc datetime.datetime.strptime().
+    - Cách 2: "from datetime import datetime, timedelta" -> Được gọi trực tiếp: datetime.now(), datetime.strptime(), hoặc timedelta().
+
+2. Xuất thời gian thành Chuỗi (Datetime -> String):
+    - Dùng hàm: thoi_gian.strftime("định_dạng")
+    - Định dạng chuẩn Việt Nam: "%d/%m/%Y %H:%M:%S" (Ngày/Tháng/Năm Giờ:Phút:Giây).
+    - LƯU Ý: Tránh dùng "%D" vì nó sẽ tự gom cụm MM/DD/YY của Mỹ, tránh dùng "%M" ở vị trí của Tháng vì %M là Phút (Tháng phải là %m viết thường).
+
+3. Ép Chuỗi ngược thành Thời gian để so sánh (String -> Datetime):
+    - Dùng hàm: datetime.strptime(chuoi_thoi_gian, "định_dạng_tương_ứng")
+    - Bắt buộc chuỗi định dạng truyền vào hàm strptime phải TRÙNG KHỚP hoàn toàn với cấu trúc của chuỗi văn bản đang có thì Python mới bóc tách được.
+
+4. Làm toán với thời gian (timedelta):
+    - Dùng để cộng/trừ một khoảng thời gian vào mốc hiện tại.
+    - Ví dụ: timedelta(days=3), timedelta(hours=5), timedelta(minutes=30).

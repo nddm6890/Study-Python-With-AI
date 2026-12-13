@@ -1,0 +1,16 @@
+Day 14 > Remember.txt
+Bài 24 SGK: Xâu kí tự (String) - Nền tảng dữ liệu văn bản
+
+1. Khái niệm và Chỉ số (Index):
+    - Xâu kí tự là dãy các kí tự nằm trong cặp dấu '' hoặc "".
+    - Mỗi kí tự được quản lý bằng một chỉ số (Index), bắt đầu từ 0 (từ trái sang phải) hoặc từ -1 (từ phải sang trái).
+
+2. Hàm đo độ dài: len(s)
+    - Trả về tổng số kí tự có trong xâu (tính cả khoảng trắng và kí tự đặc biệt).
+
+3. Duyệt xâu kí tự:
+    - Cách 1 (Duyệt trực tiếp): for kt in s: -> Rút trích từng kí tự.
+    - Cách 2 (Duyệt qua chỉ số): for i in range(len(s)): -> Biết được vị trí chính xác của từng kí tự qua s[i].
+
+4. Kỹ thuật lồng câu lệnh điều kiện (Nested If):
+    - Khi cần kiểm tra nhiều tầng điều kiện cho một chuỗi dữ liệu đầu vào, việc lồng các khối if-else tuần tự giúp chương trình bắt lỗi chính xác tại từng bước, tránh hiện tượng in trùng lặp thông báo kết quả và tối ưu hóa trải nghiệm người dùng (UX).

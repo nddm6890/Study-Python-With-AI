@@ -1,0 +1,21 @@
+Day 7 > Remember.txt
+Tổng quan về Dictionary (Từ điển) - Cấu trúc Key:Value
+
+1. Bản chất của Dictionary:
+    - Lưu trữ dữ liệu dạng cặp { "Key": "Value" }.
+    - Khác với List/Tuple tìm bằng số Index (0, 1, 2...), Dictionary tìm và gọi dữ liệu trực tiếp bằng tên gọi (Key).
+    - Các Key trong một Dictionary bắt buộc phải là DUY NHẤT và không được trùng nhau.
+
+2. Các thao tác cơ bản:
+    - Gọi dữ liệu: ten_dict["ten_key"] hoặc dùng ten_dict.get("ten_key", gia_tri_mac_dinh) để an toàn, không lo sập code nếu key không tồn tại.
+    - Sửa/Thêm dữ liệu: ten_dict["ten_key"] = gia_tri_moi
+        + Nếu Key đã có sẵn -> Đè giá trị mới lên giá trị cũ.
+        + Nếu Key chưa có -> Tự động tạo thêm cặp Key:Value mới vào cuối từ điển.
+    - Xóa dữ liệu: del ten_dict["ten_key"]
+
+3. Duyệt Dictionary bằng vòng lặp For:
+    - Chỉ lấy danh sách Key: for k in ten_dict.keys():
+    - Chỉ lấy danh sách Value: for v in ten_dict.values():
+    - Bóc tách cả cặp Key và Value cùng lúc (Dùng nhiều nhất):
+        for key, value in ten_dict.items():
+            # Sử dụng biến key và value để in hoặc xử lý logic

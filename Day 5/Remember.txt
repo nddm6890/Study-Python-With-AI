@@ -1,0 +1,27 @@
+Day 5 > Remember.txt
+List (Danh sách) và Vòng lặp nâng cao
+
+1. Khái niệm List:
+    - Là kiểu dữ liệu cho phép lưu trữ nhiều giá trị (thập cẩm mọi kiểu dữ liệu) trong một biến duy nhất.
+    - Bao bọc bởi cặp dấu ngoặc vuông [], các phần tử cách nhau bằng dấu phẩy.
+    - Cú pháp: ten_list = [phan_tu_1, phan_tu_2, ...]
+    - Chỉ số Index (Vị trí) luôn bắt đầu đếm từ số 0.
+
+2. Các hàm/phương thức cơ bản:
+    - len(ten_list): Đếm tổng số lượng phần tử đang có trong List.
+    - ten_list.append(gia_tri_moi): Thêm một phần tử mới vào cuối List.
+    - ten_list.remove(gia_tri_xoa): Xoá một phần tử cũ ở trong list
+
+3. Hai cách duyệt List bằng vòng lặp For:
+    - Cách 1 (Duyệt qua chỉ số Index - Kiểu cũ):
+        for i in range(len(ten_list)):
+            # Sử dụng ten_list[i] để lấy giá trị tại vị trí i
+    - Cách 2 (Duyệt trực tiếp - Chuẩn Pythonic, khuyên dùng):
+        for phan_tu in ten_list:
+            # Biến "phan_tu" sẽ tự động lấy trực tiếp giá trị ra để xử lý, không cần dùng range() hay index.
+
+4. BÀI HỌC XƯƠNG MÁU VỀ VỊ TRÍ ĐẶT CODE (Thụt lề):
+    - Khi làm bài toán quét/tìm kiếm phần tử trong List:
+        + Những hành động muốn lặp lại theo từng phần tử -> Đặt BÊN TRONG vòng lặp (Thụt lề).
+        + Những kết quả tổng kết (Ví dụ: thông báo thành công, an toàn) chỉ muốn chạy DUY NHẤT MỘT LẦN sau khi đã quét qua toàn bộ danh sách -> Bắt buộc phải đặt BÊN NGOÀI vòng lặp (Xóa thụt lề sát lề trái).
+        + Nếu đặt nhầm câu lệnh tổng kết vào TRONG vòng lặp, kết quả sẽ bị in lặp lại liên tục ứng với số phần tử không thỏa mãn điều kiện if.

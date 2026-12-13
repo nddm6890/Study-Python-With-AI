@@ -1,0 +1,24 @@
+Day 11 > Remember.txt
+Làm việc với File văn bản (TXT) - Quản lý cơ sở dữ liệu sơ cấp
+
+1. Tầm quan trọng của Thao tác File:
+    - Giúp lưu trữ dữ liệu bền vững xuống ổ cứng máy tính (ROM).
+    - Dữ liệu không bị biến mất hay reset về 0 mỗi khi tắt Bot hoặc khởi động lại Terminal (khác với RAM).
+
+2. Quy trình xử lý với cấu trúc hiện đại "with open":
+    - Luôn sử dụng cú pháp: with open("tên_file", "chế_độ", encoding="utf-8") as biến_file:
+    - Lợi ích: Tự động đóng file (close) khi chạy xong dòng lệnh bên trong, tránh lỗi khóa file hoặc mất dữ liệu ngầm.
+
+3. Các chế độ mở file (Mode) quan trọng:
+    - Chế độ 'w' (Write): Ghi dữ liệu mới. Nếu file đã có nội dung, nó sẽ XÓA SẠCH NỘI DUNG CŨ để ghi đè.
+    - Chế độ 'a' (Append): Ghi nối tiếp. Giữ nguyên dữ liệu cũ, nhảy xuống cuối file để viết tiếp dòng mới. Phù hợp làm hệ thống Logs, Ban-list, Giftcode.
+    - Chế độ 'r' (Read): Đọc dữ liệu từ file lên Python.
+
+4. Các hàm đọc dữ liệu kinh điển:
+    - file.read(): Đọc toàn bộ file thành một chuỗi văn bản (String) duy nhất.
+    - file.readlines(): Đọc toàn bộ file và tự động cắt thành một danh sách (List), trong đó mỗi phần tử là một dòng.
+
+5. Mẹo xử lý chuỗi nâng cao khi đọc file:
+    - Dùng vòng lặp for để duyệt qua từng dòng trong list của file.readlines().
+    - Kết hợp .strip() để xóa các ký tự xuống dòng dư thừa (\n).
+    - Kết hợp .split("|") để bóc tách dữ liệu dạng bảng (ví dụ: Tên_Mã|Số_Tiền) thành các biến độc lập phục vụ cho logic của Bot.

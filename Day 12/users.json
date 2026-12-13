@@ -1,0 +1,14 @@
+{
+    "ayurii": {
+        "class": "Admin",
+        "balance": "0"
+    },
+    "player_noob123": {
+        "class": "Police",
+        "balance": "0"
+    },
+    "ok": {
+        "class": "none",
+        "balance": "0"
+    }
+}

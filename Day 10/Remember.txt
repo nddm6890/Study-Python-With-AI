@@ -1,0 +1,20 @@
+Day 10 > Remember.txt
+Xử lý ngoại lệ (Try - Except) & Chủ động ném lỗi (Raise)
+
+1. Tầm quan trọng:
+    - Giúp bảo vệ chương trình (Bot) không bị crash (sập nguồn) khi gặp lỗi ngầm hoặc do người dùng nhập phá hoại.
+
+2. Khối cấu trúc kinh điển:
+    - try: Vùng chạy thử đoạn code có nguy cơ dính lỗi.
+    - except Tên_Lỗi: Vùng cứu hộ, chỉ kích hoạt khi vùng try dính đúng loại lỗi đó.
+    - except Exception as e: Tấm lưới bọc cuối cùng để bắt mọi loại lỗi lạ chưa xác định.
+
+3. Các lỗi thường gặp khi làm Bot:
+    - ValueError: Ép kiểu sai (ví dụ nhập chữ vào hàm int()).
+    - ZeroDivisionError: Chia một số cho số 0.
+    - KeyError: Tìm một Key không tồn tại trong Dictionary.
+    - IndexError: Gọi vị trí Index không tồn tại trong List.
+
+4. Từ khóa raise:
+    - Dùng để chủ động ép chương trình ném ra lỗi khi vi phạm các quy tắc logic hệ thống (mặc dù cú pháp code không sai).
+    - Ví dụ: raise Exception("Tài khoản đã bị khóa!") -> Nhảy thẳng xuống khối except Exception.

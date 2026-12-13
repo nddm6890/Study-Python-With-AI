@@ -1,0 +1,12 @@
+Day 8 > Remember.txt
+Tổng quan về Hàm (Functions) & Lệnh Return
+
+1. Khái niệm Hàm (Function):
+    - Dùng từ khóa 'def' để định nghĩa một khối code xử lý lặp đi lặp lại.
+    - Giúp code gọn gàng, module hóa (chia nhỏ tính năng) và dễ bảo trì.
+    - Cú pháp gọi hàm: ten_ham(tham_so_1, tham_so_2)
+
+2. Nguyên lý hoạt động của lệnh 'return':
+    - Khác với 'print()' (chỉ hét dữ liệu ra màn hình cho vui), 'return' đóng vai trò như shipper: Gom kết quả tính toán bên trong hàm và BẮN NGƯỢC ra ngoài cho code chính sử dụng.
+    - Giá trị bắn ra từ 'return' có thể hứng trực tiếp vào một biến, mang đi tính toán tiếp hoặc làm bộ lọc logic (True/False).
+    - LƯU Ý CHÍ MẠNG: Gặp lệnh 'return' là hàm dừng ngay lập tức. Mọi dòng code nằm dưới 'return' trong cùng khối hàm sẽ bị máy ngó lơ (không chạy).

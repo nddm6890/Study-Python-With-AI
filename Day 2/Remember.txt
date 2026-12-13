@@ -1,0 +1,14 @@
+Day 1+2 > Remember.txt
+int: Dùng trong số Nguyên (Ví dụ: 1, 2, 3, 4,...)
+float: Dùng trong số thực (Ví dụ: 1.2, 6.742,...)
+str: Dùng cho chữ cái (Ví dụ: a, b, c, AMPDes,...)
+bool: Dùng cho True/False
+    Trong bool có các điều kiện kèm theo
+        and: T1 and T2 (T1 và T2 cùng phải đúng)
+        or: T1 or T2 (T1 hoặc T2 đúng (1 trong 2 đúng hoặc cả 2 đều đúng))
+        not: Phủ định lại biến bool (not True = False, not False = True)
+    Các phép so sánh:
+        >: T1 > T2
+        <: T1 < T2
+        ==: T1 == T2 (Bắt buộc bằng y hệt, nếu dùng một dấu "=" thì là phép gán giá trị cho biến)
+        !=: T1 != T2 (T1 khác T2)

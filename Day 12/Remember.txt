@@ -1,0 +1,22 @@
+Day 12 > Remember.txt
+Làm việc với Cơ sở dữ liệu JSON (Cốt lõi của Discord Bot)
+
+1. Tại sao phải dùng JSON thay vì TXT?
+    - File .txt chỉ lưu trữ chuỗi văn bản thuần túy, rất khó quản lý dữ liệu lồng nhau hoặc dạng bảng phức tạp.
+    - File .json cấu trúc tương đương với Dictionary trong Python (99%), cho phép truy cập, sửa đổi, thêm bớt dữ liệu thông qua các "Key" cực kỳ nhanh chóng mà không cần bóc tách chuỗi thủ công.
+
+2. Thư viện tích hợp: import json
+    - Đây là thư viện mặc định của Python, hỗ trợ chuyển đổi qua lại giữa file JSON và Dictionary.
+
+3. Hai hàm cốt lõi cần thuộc lòng:
+    - json.load(file): Đọc nội dung từ file JSON và chuyển hóa thành một Dictionary chuẩn Python để xử lý.
+    - json.dump(dictionary, file, ...): Ghi toàn bộ dữ liệu từ Dictionary xuống file JSON dưới dạng văn bản để lưu trữ lâu dài.
+
+4. Các tham số bổ trợ quan trọng trong json.dump():
+    - indent=4: Tự động xuống dòng và thụt lề 4 khoảng trắng cho các cặp Key-Value, giúp file JSON tường minh, dễ đọc giống cấu trúc code trong VS Code.
+    - ensure_ascii=False: Bắt buộc phải có khi dữ liệu chứa ký tự tiếng Việt hoặc Emoji, giúp Python lưu trực tiếp ký tự gốc thay vì mã hóa thành dạng \u1ea3...
+
+5. Bẫy lỗi kinh điển khi vận hành thực tế:
+    - json.decoder.JSONDecodeError: Xảy ra khi dùng json.load() trên một file JSON trống rỗng (0 byte). Cách xử lý ban đầu là chủ động điền dấu ngoặc nhọn rỗng "{}" vào file.
+    - KeyError: Xảy ra khi kiểm tra tài khoản bằng cách gọi trực tiếp database[username] trong khi username đó chưa hề tồn tại.
+    - Giải pháp chống sập nguồn: Luôn dùng toán tử "if username not in database:" để kiểm tra an toàn trước khi truy xuất phần tử.

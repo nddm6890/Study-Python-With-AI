@@ -1,0 +1,25 @@
+Day 6 > Remember.txt
+Nâng cao về List & Tuple (Slicing, Sort, Reverse, Lambda)
+
+1. Kỹ thuật Slicing (Cắt mảng):
+    - Cú pháp: ten_list[start:end] -> Lấy dữ liệu từ vị trí start đến sát vị trí end (bỏ qua phần tử tại end).
+    - Mẹo nhanh: ten_list[:3] (Cắt lấy 3 phần tử đầu), ten_list[2:] (Cắt lấy từ index 2 đến hết).
+
+2. Sắp xếp & Đảo ngược:
+    - ten_list.sort(): Sắp xếp mảng tăng dần (A-Z hoặc số nhỏ -> lớn).
+    - ten_list.reverse(): Đảo ngược hoàn toàn thứ tự hiện tại của mảng từ dưới lên trên.
+
+3. Thuật toán sắp xếp List chứa Tuple (Dữ liệu phức hợp):
+    - LỖI SAI CẦN TRÁNH: Không dùng ten_list.sort(ten_list[1]) vì ten_list[1] chỉ là một phần tử cụ thể ở index 1 của cả cái balo lớn, không có ý nghĩa đại diện cột để so sánh.
+    - CÁCH GIẢI QUYẾT CHUẨN PRO (Dùng Lambda - Hàm ẩn danh):
+        Cú pháp: ten_list.sort(key=lambda item: item[1])
+        -> Giải thích: Ra lệnh cho Python khi lướt qua từng phần tử (item), hãy soi qua "kính lúp" lambda để lấy đúng con số ở vị trí index 1 (ví dụ: số Robux, số điểm) ra làm tiêu chuẩn so sánh và sắp xếp.
+
+4. Tuple - Hòm dữ liệu bất biến:
+    - Khởi tạo bằng dấu ngoặc đơn (). 
+    - Giống List ở cách đánh index từ số 0 nhưng KHÔNG THỂ sửa, thêm, hoặc xóa dữ liệu sau khi tạo.
+    - Ứng dụng: Lưu cấu hình Server cố định, hoặc lồng Tuple vào trong List để tạo các cặp dữ liệu luôn đi dính liền với nhau (Tên_Khách, Số_Tiền) không sợ bị lệch nhãn khi xáo trộn mảng.
+
+5. Hàm enumerate():
+    - Dùng trong vòng lặp For để vừa lấy ra Chỉ số index (0, 1, 2...) vừa lấy ra Giá trị của phần tử đó cùng lúc. 
+    - Cú pháp: for index, gia_tri in enumerate(ten_list):

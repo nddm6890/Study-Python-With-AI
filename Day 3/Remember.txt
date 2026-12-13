@@ -1,0 +1,17 @@
+Day 3 > Remember.txt
+if/else: Điều kiện so sánh
+if điều_kiện:
+    code trong điều kiện if
+else:
+    code trong điều kiện else
+
+GIẢI THÍCH NGUYÊN LÝ: khi đi qua if/else, nếu nó chạy thoả mãn ĐK, bắt đầu chạy code trong if, else sẽ không được chạy, nếu if không thoả mãn, else sẽ được chạy
+
+Nếu muốn thêm nhánh điều kiện phụ (phụ thuộc vào khối): dùng elif
+Cấu trúc:
+if điều_kiện_1:
+    code điều kiện 1
+elif điều_kiện_2:
+    code điều kiện 2
+else:
+    code của khối else
